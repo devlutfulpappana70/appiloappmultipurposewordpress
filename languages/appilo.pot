@@ -1,0 +1,847 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: 2024-07-09 16:01+0600\n"
+"PO-Revision-Date: 2022-05-15 23:11+0600\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.4.4\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __;esc_html__\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: assets\n"
+
+#: functions.php:33
+msgid "Default Sidebar"
+msgstr ""
+
+#: functions.php:35 functions.php:44 functions.php:53 functions.php:64
+#: functions.php:84 functions.php:95 functions.php:107 functions.php:118
+#: functions.php:127 functions.php:136 functions.php:148 functions.php:157
+#: functions.php:166 functions.php:175 functions.php:184
+msgid "Add widgets here."
+msgstr ""
+
+#: functions.php:42
+msgid "Default Left Sidebar"
+msgstr ""
+
+#: functions.php:51
+msgid "Default Right Sidebar"
+msgstr ""
+
+#: functions.php:62
+msgid "Appilo Blog Sidebar"
+msgstr ""
+
+#: functions.php:82
+msgid "Topapp Blog Sidebar"
+msgstr ""
+
+#: functions.php:93
+msgid "Topapp Footer Widget"
+msgstr ""
+
+#: functions.php:105
+msgid "Galaxy Blog Sidebar"
+msgstr ""
+
+#: functions.php:116
+msgid "Galaxy Footer Widget One"
+msgstr ""
+
+#: functions.php:125
+msgid "Galaxy Footer Widget Two"
+msgstr ""
+
+#: functions.php:134
+msgid "Galaxy Footer Widget Three"
+msgstr ""
+
+#: functions.php:146
+msgid "Products Landing Footer One"
+msgstr ""
+
+#: functions.php:155
+msgid "Products Landing Footer Two"
+msgstr ""
+
+#: functions.php:164
+msgid "Products Landing Footer Three"
+msgstr ""
+
+#: functions.php:173
+msgid "Products Landing Footer Four"
+msgstr ""
+
+#: functions.php:182
+msgid "Shop Sidebar"
+msgstr ""
+
+#: functions.php:419
+msgid "Main Menu"
+msgstr ""
+
+#: functions.php:420
+msgid "Multi Page Menu"
+msgstr ""
+
+#: functions.php:421
+msgid "Copyright Menu"
+msgstr ""
+
+#: functions.php:422
+msgid "Main Bottom Menu"
+msgstr ""
+
+#: functions.php:473
+msgid "Light gray"
+msgstr ""
+
+#: functions.php:478
+msgid "Medium gray"
+msgstr ""
+
+#: functions.php:483
+msgid "Dark gray"
+msgstr ""
+
+#: functions.php:489
+msgid "Purple"
+msgstr ""
+
+#: functions.php:495
+msgid "Dark Blue"
+msgstr ""
+
+#: functions.php:501
+msgid "Red"
+msgstr ""
+
+#: functions.php:507
+msgid "Yellow"
+msgstr ""
+
+#: functions.php:513
+msgid "Green"
+msgstr ""
+
+#: functions.php:519
+msgid "White"
+msgstr ""
+
+#: functions.php:527
+msgid "Small"
+msgstr ""
+
+#: functions.php:532
+msgid "Normal"
+msgstr ""
+
+#: functions.php:537
+msgid "Large"
+msgstr ""
+
+#: functions.php:542
+msgid "Huge"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:340
+msgid "Install Required Plugins"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:341
+msgid "Install Plugins"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:343
+#, php-format
+msgid "Installing Plugin: %s"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:345
+#, php-format
+msgid "Updating Plugin: %s"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:346
+msgid "Something went wrong with the plugin API."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:398
+msgid "Return to Required Plugins Installer"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:399
+msgid "Return to the Dashboard"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:400 inc/class-tgm-plugin-activation.php:3311
+msgid "Plugin activated successfully."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:401
+msgid "The following plugin was activated successfully:"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:403
+#, php-format
+msgid "No action taken. Plugin %1$s was already active."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:405
+#, php-format
+msgid ""
+"Plugin not activated. A higher version of %s is needed for this theme. Please "
+"update the plugin."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:407
+#, php-format
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:408
+msgid "Dismiss this notice"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:409
+msgid ""
+"There are one or more required or recommended plugins to install, update or "
+"activate."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:410
+msgid "Please contact the administrator of this site for help."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:617
+msgid "Update Required"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:735
+msgid "Set the parent_slug config variable instead."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1042
+msgid ""
+"The remote plugin package does not contain a folder with the desired slug and "
+"renaming did not work."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1042 inc/class-tgm-plugin-activation.php:1052
+msgid ""
+"Please contact the plugin provider and ask them to package their plugin according "
+"to the WordPress guidelines."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1052
+msgid ""
+"The remote plugin package consists of more than one file, but the files are not "
+"packaged in a folder."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2112
+#, php-format
+msgid "TGMPA v%s"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2421
+msgid "Required"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2424
+msgid "Recommended"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2440
+msgid "WordPress Repository"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2443
+msgid "External Source"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2446
+msgid "Pre-Packaged"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2463
+msgid "Not Installed"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2467
+msgid "Installed But Not Activated"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2469
+msgid "Active"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2475
+msgid "Required Update not Available"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2478
+msgid "Requires Update"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2481
+msgid "Update recommended"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2638
+msgid "Installed version:"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2646
+msgid "Minimum required version:"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2658
+msgid "Available version:"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2681
+msgid "No plugins to install, update or activate."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2695
+msgid "Plugin"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2696
+msgid "Source"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2697
+msgid "Type"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2701
+msgid "Version"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2702
+msgid "Status"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2751
+#, php-format
+msgid "Install %2$s"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2756
+#, php-format
+msgid "Update %2$s"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2762
+#, php-format
+msgid "Activate %2$s"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2834
+msgid "Upgrade message from the plugin author:"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2867
+msgid "Install"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2873
+msgid "Update"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2876
+msgid "Activate"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2907
+msgid "No plugins were selected to be installed. No action taken."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2909
+msgid "No plugins were selected to be updated. No action taken."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2950
+msgid "No plugins are available to be installed at this time."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2952
+msgid "No plugins are available to be updated at this time."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3059
+msgid "No plugins were selected to be activated. No action taken."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3085
+msgid "No plugins are available to be activated at this time."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3310
+msgid "Plugin activation failed."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3655
+#, php-format
+msgid "Updating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3658
+#, php-format
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3660
+#, php-format
+msgid "The installation of %1$s failed."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3664
+msgid ""
+"The installation and activation process is starting. This process may take a while "
+"on some hosts, so please be patient."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3666
+#, php-format
+msgid "%1$s installed and activated successfully."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3667
+msgid "All installations and activations have been completed."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3669
+#, php-format
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3672
+msgid ""
+"The installation process is starting. This process may take a while on some hosts, "
+"so please be patient."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3674
+#, php-format
+msgid "%1$s installed successfully."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3675
+msgid "All installations have been completed."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3677
+#, php-format
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3682
+msgid "Show Details"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3682
+msgid "Hide Details"
+msgstr ""
+
+#: inc/template-functions.php:65 inc/template-functions.php:404
+#: inc/template-functions.php:624
+msgid "Comment"
+msgstr ""
+
+#: inc/template-functions.php:66 inc/template-functions.php:405
+#: inc/template-functions.php:625
+#, php-format
+msgid "You must be <a href=\"%s\">logged in</a> to post a comment."
+msgstr ""
+
+#: inc/template-functions.php:67 inc/template-functions.php:406
+#: inc/template-functions.php:626
+#, php-format
+msgid ""
+"Logged in as <a href=\"%1$s\">%2$s</a>. <a href=\"%3$s\" title=\"Log out of this "
+"account\">Log out?</a>"
+msgstr ""
+
+#: inc/template-functions.php:68 inc/template-functions.php:407
+msgid "Your email address will not be published."
+msgstr ""
+
+#: inc/template-functions.php:73 inc/template-functions.php:412
+#: inc/template-functions.php:632
+#, php-format
+msgid "Leave a Reply to %s"
+msgstr ""
+
+#: inc/template-functions.php:74 inc/template-functions.php:413
+#: inc/template-functions.php:633
+msgid "Cancel reply"
+msgstr ""
+
+#: inc/template-functions.php:75
+msgid "Post Now"
+msgstr ""
+
+#: inc/template-functions.php:414
+msgid "Post Comment"
+msgstr ""
+
+#: inc/template-functions.php:578 inc/template-functions.php:791
+#: inc/template-functions.php:799
+#, php-format
+msgid "%s"
+msgstr ""
+
+#: inc/template-functions.php:578 inc/template-functions.php:800
+#, php-format
+msgid "%1$s"
+msgstr ""
+
+#: inc/template-functions.php:634
+msgid "Submit"
+msgstr ""
+
+#: inc/template-tags.php:62
+msgid ", "
+msgstr ""
+
+#: inc/template-tags.php:65
+#, php-format
+msgid "Posted in %1$s"
+msgstr ""
+
+#: inc/template-tags.php:72
+#, php-format
+msgid "Tagged %1$s"
+msgstr ""
+
+#: inc/template-tags.php:82
+#, php-format
+msgid "Leave a Comment<span class=\"screen-reader-text\"> on %s</span>"
+msgstr ""
+
+#: inc/template-tags.php:99
+#, php-format
+msgid "Edit <span class=\"screen-reader-text\">%s</span>"
+msgstr ""
+
+#: inc/tgm-init.php:62
+msgid "Elementor"
+msgstr ""
+
+#: inc/tgm-init.php:67
+msgid "Appilo Demo Importer"
+msgstr ""
+
+#: inc/tgm-init.php:72
+msgid "Appilo Core"
+msgstr ""
+
+#: inc/tgm-init.php:78
+msgid "Appilo Admin"
+msgstr ""
+
+#: inc/tgm-init.php:84
+msgid "Revolution Slider"
+msgstr ""
+
+#: inc/tgm-init.php:90
+msgid "Wp Domain Checker"
+msgstr ""
+
+#: inc/tgm-init.php:96
+msgid "Contact Form 7"
+msgstr ""
+
+#: inc/tgm-init.php:101
+msgid "WooCommerce"
+msgstr ""
+
+#: inc/tgm-init.php:106
+msgid "WooCommerce Floating Cart"
+msgstr ""
+
+#: inc/tgm-init.php:116
+msgid "MultiSite Shared Navigation"
+msgstr ""
+
+#: js/appilo-js-plugin.js:1
+msgid "d"
+msgstr ""
+
+#: js/appilo-js-plugin.js:1
+msgid "o"
+msgstr ""
+
+#: js/appilo-js-plugin.js:1
+msgid "m"
+msgstr ""
+
+#: js/appilo-js-plugin.js:1
+msgid "y"
+msgstr ""
+
+#: js/appilo-js-plugin.js:1
+msgid "@"
+msgstr ""
+
+#: js/appilo-js-plugin.js:1
+msgid "!"
+msgstr ""
+
+#: layouts/default-headers/default-header-2.php:125
+#: layouts/default-headers/default-header-21.php:133
+#: layouts/default-headers/default-header-3.php:105
+#: layouts/default-headers/default-header-4.php:103
+#: layouts/default-headers/default-header-5.php:103
+#: layouts/default-headers/default-header-6.php:103
+#: layouts/default-headers/default-header-7.php:134
+#: layouts/default-headers/default-header-8.php:130
+#: layouts/default-headers/default-header-9.php:130
+#, php-format
+msgid "Author: %s"
+msgstr ""
+
+#: layouts/default-headers/default-header-2.php:127
+#: layouts/default-headers/default-header-21.php:135
+#: layouts/default-headers/default-header-3.php:107
+#: layouts/default-headers/default-header-4.php:105
+#: layouts/default-headers/default-header-5.php:105
+#: layouts/default-headers/default-header-6.php:105
+#: layouts/default-headers/default-header-7.php:136
+#: layouts/default-headers/default-header-8.php:132
+#: layouts/default-headers/default-header-9.php:132
+#, php-format
+msgid "Day: %s"
+msgstr ""
+
+#: layouts/default-headers/default-header-2.php:129
+#: layouts/default-headers/default-header-21.php:137
+#: layouts/default-headers/default-header-3.php:109
+#: layouts/default-headers/default-header-4.php:107
+#: layouts/default-headers/default-header-5.php:107
+#: layouts/default-headers/default-header-6.php:107
+#: layouts/default-headers/default-header-7.php:138
+#: layouts/default-headers/default-header-8.php:134
+#: layouts/default-headers/default-header-9.php:134
+#, php-format
+msgid "Month: %s"
+msgstr ""
+
+#: layouts/default-headers/default-header-2.php:131
+#: layouts/default-headers/default-header-21.php:139
+#: layouts/default-headers/default-header-3.php:111
+#: layouts/default-headers/default-header-4.php:109
+#: layouts/default-headers/default-header-5.php:109
+#: layouts/default-headers/default-header-6.php:109
+#: layouts/default-headers/default-header-7.php:140
+#: layouts/default-headers/default-header-8.php:136
+#: layouts/default-headers/default-header-9.php:136
+#, php-format
+msgid "Year: %s"
+msgstr ""
+
+#: layouts/default-headers/default-header-2.php:155
+#: layouts/default-headers/default-header-21.php:163
+#: layouts/default-headers/default-header-3.php:135
+#: layouts/default-headers/default-header-4.php:133
+#: layouts/default-headers/default-header-5.php:133
+#: layouts/default-headers/default-header-6.php:133
+#: layouts/default-headers/default-header-7.php:164
+#: layouts/default-headers/default-header-8.php:160
+#: layouts/default-headers/default-header-9.php:160
+#: layouts/search-layouts/search-layout-1.php:27
+#: layouts/search-layouts/search-layout-10.php:28
+#: layouts/search-layouts/search-layout-11.php:28
+#: layouts/search-layouts/search-layout-12.php:28
+#: layouts/search-layouts/search-layout-13.php:28
+#: layouts/search-layouts/search-layout-14.php:28
+#: layouts/search-layouts/search-layout-15.php:28
+#: layouts/search-layouts/search-layout-16.php:28
+#: layouts/search-layouts/search-layout-17.php:28
+#: layouts/search-layouts/search-layout-18.php:28
+#: layouts/search-layouts/search-layout-19.php:28
+#: layouts/search-layouts/search-layout-2.php:28
+#: layouts/search-layouts/search-layout-20.php:28
+#: layouts/search-layouts/search-layout-21.php:28
+#: layouts/search-layouts/search-layout-22.php:28
+#: layouts/search-layouts/search-layout-23.php:28
+#: layouts/search-layouts/search-layout-3.php:29
+#: layouts/search-layouts/search-layout-4.php:29
+#: layouts/search-layouts/search-layout-5.php:29
+#: layouts/search-layouts/search-layout-6.php:29
+#: layouts/search-layouts/search-layout-7.php:28
+#: layouts/search-layouts/search-layout-8.php:28
+#: layouts/search-layouts/search-layout-9.php:28
+#, php-format
+msgid "Search Results for: %s"
+msgstr ""
+
+#: layouts/default-headers/default-header-2.php:159
+#: layouts/default-headers/default-header-21.php:167
+#: layouts/default-headers/default-header-3.php:139
+#: layouts/default-headers/default-header-4.php:137
+#: layouts/default-headers/default-header-5.php:137
+#: layouts/default-headers/default-header-6.php:137
+#: layouts/default-headers/default-header-7.php:168
+#: layouts/default-headers/default-header-8.php:164
+#: layouts/default-headers/default-header-9.php:164
+msgid "Archives"
+msgstr ""
+
+#: template-parts/comments-layouts/comments-layout-1.php:39
+#: template-parts/comments-layouts/comments-layout-10.php:32
+#: template-parts/comments-layouts/comments-layout-11.php:32
+#: template-parts/comments-layouts/comments-layout-12.php:32
+#: template-parts/comments-layouts/comments-layout-13.php:32
+#: template-parts/comments-layouts/comments-layout-14.php:32
+#: template-parts/comments-layouts/comments-layout-15.php:32
+#: template-parts/comments-layouts/comments-layout-16.php:32
+#: template-parts/comments-layouts/comments-layout-17.php:32
+#: template-parts/comments-layouts/comments-layout-18.php:32
+#: template-parts/comments-layouts/comments-layout-19.php:32
+#: template-parts/comments-layouts/comments-layout-2.php:32
+#: template-parts/comments-layouts/comments-layout-20.php:32
+#: template-parts/comments-layouts/comments-layout-21.php:32
+#: template-parts/comments-layouts/comments-layout-22.php:32
+#: template-parts/comments-layouts/comments-layout-23.php:32
+#: template-parts/comments-layouts/comments-layout-3.php:39
+#: template-parts/comments-layouts/comments-layout-4.php:39
+#: template-parts/comments-layouts/comments-layout-5.php:39
+#: template-parts/comments-layouts/comments-layout-6.php:39
+#: template-parts/comments-layouts/comments-layout-7.php:32
+#: template-parts/comments-layouts/comments-layout-8.php:32
+#: template-parts/comments-layouts/comments-layout-9.php:32
+msgid "&larr; Older Comments"
+msgstr ""
+
+#: template-parts/comments-layouts/comments-layout-1.php:40
+#: template-parts/comments-layouts/comments-layout-10.php:33
+#: template-parts/comments-layouts/comments-layout-11.php:33
+#: template-parts/comments-layouts/comments-layout-12.php:33
+#: template-parts/comments-layouts/comments-layout-13.php:33
+#: template-parts/comments-layouts/comments-layout-14.php:33
+#: template-parts/comments-layouts/comments-layout-15.php:33
+#: template-parts/comments-layouts/comments-layout-16.php:33
+#: template-parts/comments-layouts/comments-layout-17.php:33
+#: template-parts/comments-layouts/comments-layout-18.php:33
+#: template-parts/comments-layouts/comments-layout-19.php:33
+#: template-parts/comments-layouts/comments-layout-2.php:33
+#: template-parts/comments-layouts/comments-layout-20.php:33
+#: template-parts/comments-layouts/comments-layout-21.php:33
+#: template-parts/comments-layouts/comments-layout-22.php:33
+#: template-parts/comments-layouts/comments-layout-23.php:33
+#: template-parts/comments-layouts/comments-layout-3.php:40
+#: template-parts/comments-layouts/comments-layout-4.php:40
+#: template-parts/comments-layouts/comments-layout-5.php:40
+#: template-parts/comments-layouts/comments-layout-6.php:40
+#: template-parts/comments-layouts/comments-layout-7.php:33
+#: template-parts/comments-layouts/comments-layout-8.php:33
+#: template-parts/comments-layouts/comments-layout-9.php:33
+msgid "Newer Comments &rarr;"
+msgstr ""
+
+#: template-parts/content-none-layouts/content-none-layout-1.php:20
+#: template-parts/content-none-layouts/content-none-layout-10.php:20
+#: template-parts/content-none-layouts/content-none-layout-11.php:20
+#: template-parts/content-none-layouts/content-none-layout-12.php:20
+#: template-parts/content-none-layouts/content-none-layout-13.php:20
+#: template-parts/content-none-layouts/content-none-layout-14.php:20
+#: template-parts/content-none-layouts/content-none-layout-15.php:20
+#: template-parts/content-none-layouts/content-none-layout-16.php:20
+#: template-parts/content-none-layouts/content-none-layout-17.php:20
+#: template-parts/content-none-layouts/content-none-layout-18.php:20
+#: template-parts/content-none-layouts/content-none-layout-19.php:20
+#: template-parts/content-none-layouts/content-none-layout-2.php:20
+#: template-parts/content-none-layouts/content-none-layout-20.php:20
+#: template-parts/content-none-layouts/content-none-layout-21.php:20
+#: template-parts/content-none-layouts/content-none-layout-22.php:20
+#: template-parts/content-none-layouts/content-none-layout-23.php:20
+#: template-parts/content-none-layouts/content-none-layout-3.php:20
+#: template-parts/content-none-layouts/content-none-layout-4.php:20
+#: template-parts/content-none-layouts/content-none-layout-5.php:20
+#: template-parts/content-none-layouts/content-none-layout-6.php:20
+#: template-parts/content-none-layouts/content-none-layout-7.php:20
+#: template-parts/content-none-layouts/content-none-layout-8.php:20
+#: template-parts/content-none-layouts/content-none-layout-9.php:20
+#, php-format
+msgid "Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+
+#: woocommerce/woo-functions.php:37
+msgid "Buy now"
+msgstr ""
+
+#: woocommerce/woo-functions.php:162
+msgid "Appilo Woo Customize"
+msgstr ""
+
+#: woocommerce/woo-functions.php:177
+msgid "Appilo Woo Settings"
+msgstr ""
+
+#: woocommerce/woo-functions.php:177
+msgid "Appilo all woocommerce settings in here."
+msgstr ""
+
+#: woocommerce/woo-functions.php:180
+msgid "Product Shop Page Title"
+msgstr ""
+
+#: woocommerce/woo-functions.php:181
+msgid "example: products"
+msgstr ""
+
+#: woocommerce/woo-functions.php:184 woocommerce/woo-functions.php:191
+msgid "Type a title for the shop page."
+msgstr ""
+
+#: woocommerce/woo-functions.php:187
+msgid "Product Shop Page Sub Title"
+msgstr ""
+
+#: woocommerce/woo-functions.php:188
+msgid "example: We supply some constructional product from our shop!"
+msgstr ""
+
+#: woocommerce/woo-functions.php:195
+msgid "Products Per Shop Page"
+msgstr ""
+
+#: woocommerce/woo-functions.php:196
+msgid "example 12 products per shop page"
+msgstr ""
+
+#: woocommerce/woo-functions.php:199 woocommerce/woo-functions.php:207
+msgid "Put the number how many products you want to display in a page"
+msgstr ""
+
+#: woocommerce/woo-functions.php:203
+msgid "Products Per Shop Row"
+msgstr ""
+
+#: woocommerce/woo-functions.php:204
+msgid "example 3 products per shop page"
+msgstr ""
+
+#: woocommerce/woo-functions.php:211
+msgid "Products Per Products Page"
+msgstr ""
+
+#: woocommerce/woo-functions.php:212
+msgid "example 6 products per product page"
+msgstr ""
+
+#: woocommerce/woo-functions.php:215
+msgid "Put the number how many products you want to display in a related page"
+msgstr ""
